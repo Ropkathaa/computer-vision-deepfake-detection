@@ -1,0 +1,42 @@
+﻿# Datasets - do not upload
+data/
+Ai_VS_Real_ART/
+FaceForensics/
+rvf10k/
+Test_dataset/
+test_images/
+new_test/
+
+# Trained models and checkpoints
+*.pth
+*.pt
+*.pkl
+*.pickle
+*.ckpt
+*.h5
+*.hdf5
+*.onnx
+*.safetensors
+
+# Dataset archives
+*.zip
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and environment variables
+.env
+.env.*
+
+# Logs
+*.log
